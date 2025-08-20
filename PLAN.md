@@ -1,1 +1,1 @@
-# IMPORTANT THINGS I DECIDED BEFORE STARTING
+# important things I decided before starting
