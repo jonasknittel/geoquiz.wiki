@@ -6,9 +6,7 @@
 * No perfectionism
 
 # Project-description
-I want my geoquiz to be a game where you have to click the specified region on a map as fast as possible.
-I want the cursor movement and clicks to be recorded, so you can playback rounds and learn from your mistakes.
-Maybe some analytics (e.g. reaction time, efficiency...) and a training mode.
+The GeoQuiz will be an interactive game where players must quickly click on a specified region on a map. During each round, the player’s cursor movements and clicks will be recorded, allowing full playback of the attempt to review performance and learn from mistakes. The game will also provide analytics such as reaction time and accuracy/efficiency. Additionally, a training mode will be included to let players practice and improve their skills.
 
 
 # Avoid (from habitTracker v1)
