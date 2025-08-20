@@ -5,7 +5,7 @@
 * Learn new Technologies
 * No perfectionism
 
-# Project
+# Project-description
 I want my geoquiz to be a game where you have to click the specified region on a map as fast as possible.
 I want the cursor movement and clicks to be recorded, so you can playback rounds and learn from your mistakes.
 Maybe some analytics (e.g. reaction time, efficiency...) and a training mode.
