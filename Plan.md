@@ -16,6 +16,13 @@ The GeoQuiz will be an interactive game where players must quickly click on a sp
 - **Frontend:** React, Leaflet  
 - **API:** OpenAPI (Swagger-Spec)
 
+# Minimal viable product (MVP)
+- Selectable map
+- Playable game
+  - Start / Stop
+  - Regions as buttons
+- Replay mode
+
 
 # Avoid (from habitTracker v1)
 * Not enough initial planning
