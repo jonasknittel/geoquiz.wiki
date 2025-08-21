@@ -25,7 +25,7 @@ The GeoQuiz will be an interactive game where players must quickly click on a sp
 
 
 # UML-Classdiagram
-<img width="1682" height="1584" alt="image" src="https://github.com/user-attachments/assets/3060660e-97dc-4998-a0f4-165619edfc64" />
+<img alt="image" src="https://github.com/user-attachments/assets/3060660e-97dc-4998-a0f4-165619edfc64" />
 
 
 
