@@ -1,12 +1,20 @@
+# Project-description
+The GeoQuiz will be an interactive game where players must quickly click on a specified region on a map. During each round, the player’s cursor movements and clicks will be recorded, allowing full playback of the attempt to review performance and learn from mistakes. The game will also provide analytics such as reaction time and accuracy/efficiency. Additionally, a training mode will be included to let players practice and improve their skills.
+
+
 # Goals
 * Portfolio piece
 * Fun to use
 * Analytics
 * Learn new Technologies
 * No perfectionism
+* timely completion
 
-# Project-description
-The GeoQuiz will be an interactive game where players must quickly click on a specified region on a map. During each round, the player’s cursor movements and clicks will be recorded, allowing full playback of the attempt to review performance and learn from mistakes. The game will also provide analytics such as reaction time and accuracy/efficiency. Additionally, a training mode will be included to let players practice and improve their skills.
+
+# Tech-Stack
+- **Backend:** Node.js (Express), Prisma, SQLite  
+- **Frontend:** React, Leaflet  
+- **API:** OpenAPI (Swagger-Spec)
 
 
 # Avoid (from habitTracker v1)
