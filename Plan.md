@@ -29,6 +29,13 @@ The GeoQuiz will be an interactive game where players must quickly click on a sp
 <img alt="image" src="https://github.com/user-attachments/assets/3060660e-97dc-4998-a0f4-165619edfc64" />
 
 
+# UI-Layout
+- main
+- create
+- game
+- playback
+- history
+
 
 # Avoid (from habitTracker v1)
 * Not enough initial planning
