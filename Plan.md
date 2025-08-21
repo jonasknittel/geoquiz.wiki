@@ -17,6 +17,7 @@ The GeoQuiz will be an interactive game where players must quickly click on a sp
 - **API:** OpenAPI (Swagger-Spec)
 
 # Minimal viable product (MVP)
+- creatable map
 - Selectable map
 - Playable game
   - Start / Stop
